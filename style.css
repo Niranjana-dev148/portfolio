@@ -136,6 +136,7 @@ section {
     font-size: 18px;
     max-width: 500px;
     margin: auto;
+    text-align: justify;
     line-height: 1.8;
 }
 
